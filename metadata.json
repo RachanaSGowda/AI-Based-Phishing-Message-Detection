@@ -1,0 +1,5 @@
+{
+  "name": "PhishShield AI",
+  "description": "An advanced cybersecurity assistant that analyzes messages for potential phishing threats using the Gemini API. It identifies suspicious links, urgency, and requests for sensitive information to keep you safe online.",
+  "requestFramePermissions": []
+}
