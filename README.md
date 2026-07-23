@@ -1,20 +1,79 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🛡️ AI-Based Phishing Message Detection
 
-# Run and deploy your AI Studio app
+## 📌 Overview
+AI-Based Phishing Message Detection is a web application that helps users identify whether an email or SMS message is legitimate or a phishing attempt. The system analyzes the text content using Machine Learning and Natural Language Processing (NLP) techniques to classify messages as **Safe** or **Phishing**.
 
-This contains everything you need to run your app locally.
+This project aims to improve cybersecurity awareness by helping users recognize malicious messages before they become victims of scams.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1eXX_lgf2rOuqNyi_NvCVj3MdEcWiJo7S
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+- Detect phishing emails and SMS messages
+- AI-powered text classification
+- User-friendly web interface
+- Real-time prediction
+- Displays prediction result with confidence
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Technologies Used
+
+- TypeScript
+- HTML
+- CSS
+- JavaScript
+- Machine Learning
+- Natural Language Processing (NLP)
+
+---
+
+## 📂 Project Structure
+
+```
+AI-Based-Phishing-Message-Detection/
+│── frontend/
+│── backend/
+│── model/
+│── dataset/
+│── README.md
+```
+
+---
+
+## 🚀 How It Works
+
+1. User enters an email or SMS message.
+2. The message is preprocessed.
+3. The trained AI model analyzes the text.
+4. The system predicts whether the message is:
+   - ✅ Safe
+   - ⚠️ Phishing
+5. The prediction is displayed instantly.
+
+---
+
+## 🎯 Applications
+
+- Email Security
+- SMS Scam Detection
+- Cybersecurity Awareness
+- Personal Digital Safety
+
+---
+
+## 📈 Future Enhancements
+
+- Detect phishing URLs
+- Multi-language support
+- Browser Extension
+- Explainable AI predictions
+- Cloud deployment
+
+---
+
+## 👩‍💻 Author
+
+**Rachana S**
+
+GitHub: https://github.com/RachanaSGowda
